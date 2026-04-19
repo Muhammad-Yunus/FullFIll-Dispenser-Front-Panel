@@ -1,2 +1,4 @@
-# FullFIll-Dispenser-Front-Panel
-FullFIll Dispenser Front Panel Design
+# FullFill-Dispenser-Front-Panel
+FullFill Dispenser Front Panel Design
+
+![](Doc/Design.png)
